@@ -1,0 +1,332 @@
+
+          -------------------------------------------------------
+          Amber 22 PMEMD                              2022
+          -------------------------------------------------------
+
+| PMEMD implementation of SANDER, Release 22
+
+|  Compiled date/time: Thu Apr 14 20:06:37 2022
+| Run on 06/25/2025 at 08:20:46
+
+|   Executable path: /users/AMBER/exe/pmemd22
+| Working directory: /home/upC/simon-PhEtA_RPEAB_OUT_MIN-25:Jun:08:20:39
+|          Hostname: Unknown
+  [-O]verwriting output
+
+File Assignments:
+|   MDIN: MIN.IN                                                                
+|  MDOUT: min.lis                                                               
+| INPCRD: parm.rst7                                                             
+|   PARM: parm.parm7                                                            
+| RESTRT: min.rst7                                                              
+|   REFC: refc                                                                  
+|  MDVEL: mdvel                                                                 
+|   MDEN: mden                                                                  
+|  MDCRD: mdcrd                                                                 
+| MDINFO: mdinfo                                                                
+|LOGFILE: logfile                                                               
+|  MDFRC: mdfrc                                                                 
+
+
+ Here is the input file:
+
+# Minimisation                                                                 
+ &cntrl                                                                        
+   imin=1,                                                                     
+   ntb = 1, ntp=0,                                                             
+   ntc = 1, ntf=1,                                                             
+   cut = 12.0, ntxo=1,                                                         
+   ntpr = 250,                                                                 
+   maxcyc=2000, ncyc=1000,                                                     
+ &end                                                                          
+                                                                               
+
+
+Note: ig = -1. Setting random seed to   941733 based on wallclock time in
+      microseconds and disabling the synchronization of random numbers 
+      between tasks to improve performance.
+| irandom = 1, using AMBER's internal random number generator (default).
+ 
+ 
+| Conditional Compilation Defines Used:
+| MPI
+| PUBFFT
+| BINTRAJ
+| EMIL
+
+| Largest sphere to fit in unit cell has radius =    30.000
+
+| New format PARM file being parsed.
+| Version =    2.000 Date = 06/24/25 Time = 13:14:15
+
+| Note: 1-4 EEL scale factors are being read from the topology file.
+
+| Note: 1-4 VDW scale factors are being read from the topology file.
+| Duplicated    0 dihedrals
+
+| Duplicated    0 dihedrals
+
+--------------------------------------------------------------------------------
+   1.  RESOURCE   USE: 
+--------------------------------------------------------------------------------
+
+ getting new box info from bottom of inpcrd
+ NATOM  =   10218 NTYPES =      17 NBONH =    4092 MBONA  =    4146
+ NTHETH =   10189 MTHETA =    2237 NPHIH =     371 MPHIA  =     361
+ NHPARM =       0 NPARM  =       0 NNB   =   21291 NRES   =    1999
+ NBONA  =    4146 NTHETA =    2237 NPHIA =     361 NUMBND =      27
+ NUMANG =      44 NPTRA  =      63 NATYP =      17 NPHB   =       0
+ IFBOX  =       1 NMXRS  =      69 IFCAP =       0 NEXTRA =       0
+ NCOPY  =       0
+
+| Coordinate Index Table dimensions:     8    8    8
+| Direct force subcell size =     7.5000    7.5000    7.5000
+
+     BOX TYPE: RECTILINEAR
+
+--------------------------------------------------------------------------------
+   2.  CONTROL  DATA  FOR  THE  RUN
+--------------------------------------------------------------------------------
+
+# PhOH_ETHYL_AMINE+BARF+1R-1-phenylethan-1-amonium(258) + 1992xDCM_RESP_PCM(5)  
+
+General flags:
+     imin    =       1, nmropt  =       0
+
+Nature and format of input:
+     ntx     =       1, irest   =       0, ntrx    =       1
+
+Nature and format of output:
+     ntxo    =       1, ntpr    =     250, ntrx    =       1, ntwr    =       1
+     iwrap   =       0, ntwx    =       0, ntwv    =       0, ntwe    =       0
+     ioutfm  =       1, ntwprt  =       0, idecomp =       0, rbornstat=      0
+
+Potential function:
+     ntf     =       1, ntb     =       1, igb     =       0, nsnb    =      25
+     ipol    =       0, gbsa    =       0, iesp    =       0
+     dielc   =   1.00000, cut     =  12.00000, intdiel =   1.00000
+
+Frozen or restrained atoms:
+     ibelly  =       0, ntr     =       0
+
+Energy minimization:
+     maxcyc  =    2000, ncyc    =    1000, ntmin   =       1
+     dx0     =   0.01000, drms    =   0.00010
+
+| Intermolecular bonds treatment:
+|     no_intermolecular_bonds =       1
+
+| Energy averages sample interval:
+|     ene_avg_sampling =       1
+
+Ewald parameters:
+     verbose =       0, ew_type =       0, nbflag  =       1, use_pme =       1
+     vdwmeth =       1, eedmeth =       1, netfrc  =       0
+     Box X =   60.000   Box Y =   60.000   Box Z =   60.000
+     Alpha =   90.000   Beta  =   90.000   Gamma =   90.000
+     NFFT1 =   64       NFFT2 =   60       NFFT3 =   60
+     Cutoff=   12.000   Tol   =0.100E-04
+     Ewald Coefficient =  0.22664
+     Interpolation order =    4
+
+| PMEMD ewald parallel performance parameters:
+|     block_fft =    0
+|     fft_blk_y_divisor =    2
+|     excl_recip =    0
+|     excl_master =    0
+|     atm_redist_freq =  320
+
+--------------------------------------------------------------------------------
+   3.  ATOMIC COORDINATES AND VELOCITIES
+--------------------------------------------------------------------------------
+
+# PhOH_ETHYL_AMINE+BARF+1R-1-phenylethan-1-amonium(258) + 1992xDCM_RESP_PCM(5)  
+ begin time read from input coords =     0.000 ps
+
+ 
+ Number of triangulated 3-point waters found:        0
+
+     Sum of charges from parm topology file =   0.00003569
+     Forcing neutrality...
+
+| Dynamic Memory, Types Used:
+| Reals              517461
+| Integers           551718
+
+| Nonbonded Pairs Initial Allocation:      396202
+
+| Running AMBER/MPI version on   16 MPI task
+
+ 
+--------------------------------------------------------------------------------
+   4.  RESULTS
+--------------------------------------------------------------------------------
+
+ ---------------------------------------------------
+ APPROXIMATING switch and d/dx switch using CUBIC SPLINE INTERPOLATION
+ using   5000.0 points per unit in tabled values
+ TESTING RELATIVE ERROR over r ranging from 0.0 to cutoff
+| CHECK switch(x): max rel err =   0.2738E-14   at   2.422500
+| CHECK d/dx switch(x): max rel err =   0.7967E-11   at   2.716640
+ ---------------------------------------------------
+|---------------------------------------------------
+| APPROXIMATING direct energy using CUBIC SPLINE INTERPOLATION
+|  with   50.0 points per unit in tabled values
+| Relative Error Limit not exceeded for r .gt.   2.27
+| APPROXIMATING direct force using CUBIC SPLINE INTERPOLATION
+|  with   50.0 points per unit in tabled values
+| Relative Error Limit not exceeded for r .gt.   2.78
+|---------------------------------------------------
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+      1       1.0615E+06     4.0642E+04     3.8806E+06     Cl1       290
+
+ BOND    =     1676.2692  ANGLE   =     3114.3205  DIHED      =       43.6866
+ VDWAALS =  1060382.9171  EEL     =    -3666.2892  HBOND      =        0.0000
+ 1-4 VDW =       59.3319  1-4 EEL =      -73.7261  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    250      -1.3875E+04     8.9432E-01     3.2385E+01     C4A        81
+
+ BOND    =       27.6612  ANGLE   =      213.5220  DIHED      =       43.3999
+ VDWAALS =   -10183.7234  EEL     =    -3939.5701  HBOND      =        0.0000
+ 1-4 VDW =       60.4898  1-4 EEL =      -96.5141  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    500      -1.4517E+04     3.1061E-01     8.0943E+00     C4A        81
+
+ BOND    =       19.6549  ANGLE   =      201.3126  DIHED      =       39.8886
+ VDWAALS =   -10583.8727  EEL     =    -4153.5380  HBOND      =        0.0000
+ 1-4 VDW =       57.7829  1-4 EEL =      -98.2477  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+    750      -1.4846E+04     3.2907E-01     1.0807E+01     C1A        70
+
+ BOND    =       18.4293  ANGLE   =      196.6884  DIHED      =       38.7146
+ VDWAALS =   -10759.5344  EEL     =    -4298.3961  HBOND      =        0.0000
+ 1-4 VDW =       57.1394  1-4 EEL =      -99.1228  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1000      -1.5061E+04     5.0822E-01     2.0681E+01     C4A        49
+
+ BOND    =       18.3774  ANGLE   =      194.4344  DIHED      =       38.0129
+ VDWAALS =   -10864.4947  EEL     =    -4405.0592  HBOND      =        0.0000
+ 1-4 VDW =       56.8299  1-4 EEL =      -99.5930  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1250      -1.5753E+04     3.8119E-01     9.0274E+00     C5        243
+
+ BOND    =       19.2498  ANGLE   =      191.5384  DIHED      =       35.0109
+ VDWAALS =   -11172.3528  EEL     =    -4784.1521  HBOND      =        0.0000
+ 1-4 VDW =       55.0902  1-4 EEL =      -97.2347  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1500      -1.5921E+04     3.1412E-01     1.1357E+01     C5        243
+
+ BOND    =       18.6264  ANGLE   =      190.8127  DIHED      =       34.2451
+ VDWAALS =   -11248.9177  EEL     =    -4873.0513  HBOND      =        0.0000
+ 1-4 VDW =       55.3874  1-4 EEL =      -97.7713  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   1750      -1.6060E+04     2.3847E-01     9.9344E+00     N1        251
+
+ BOND    =       18.0703  ANGLE   =      190.5786  DIHED      =       33.6945
+ VDWAALS =   -11312.1681  EEL     =    -4946.7406  HBOND      =        0.0000
+ 1-4 VDW =       55.5176  1-4 EEL =      -98.6810  RESTRAINT  =        0.0000
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2000      -1.6172E+04     1.3183E-01     4.0160E+00     H12       258
+
+ BOND    =       17.8849  ANGLE   =      189.1594  DIHED      =       33.2130
+ VDWAALS =   -11362.8748  EEL     =    -5005.3690  HBOND      =        0.0000
+ 1-4 VDW =       55.5014  1-4 EEL =      -99.6021  RESTRAINT  =        0.0000
+
+
+  Maximum number of minimization cycles reached.
+
+
+                    FINAL RESULTS
+
+
+
+   NSTEP       ENERGY          RMS            GMAX         NAME    NUMBER
+   2000      -1.6172E+04     1.3183E-01     4.0160E+00     H12       258
+
+ BOND    =       17.8849  ANGLE   =      189.1594  DIHED      =       33.2130
+ VDWAALS =   -11362.8748  EEL     =    -5005.3690  HBOND      =        0.0000
+ 1-4 VDW =       55.5014  1-4 EEL =      -99.6021  RESTRAINT  =        0.0000
+--------------------------------------------------------------------------------
+   5.  TIMINGS
+--------------------------------------------------------------------------------
+
+|  NonSetup CPU Time in Major Routines, Average for All Tasks:
+|
+|     Routine           Sec        %
+|     ------------------------------
+|     DataDistrib       1.65   22.54
+|     Nonbond           5.54   75.92
+|     Bond              0.01    0.20
+|     Angle             0.07    0.98
+|     Dihedral          0.01    0.18
+|     Shake             0.00    0.00
+|     Other             0.01    0.19
+|     ------------------------------
+|     Total             7.30
+
+|  PME Nonbond Pairlist CPU Time, Average for All Tasks:
+|
+|     Routine              Sec        %
+|     ---------------------------------
+|     Set Up Cit           0.01    0.20
+|     Build List           0.12    1.68
+|     ---------------------------------
+|     Total                0.14    1.87
+
+|  PME Direct Force CPU Time, Average for All Tasks:
+|
+|     Routine              Sec        %
+|     ---------------------------------
+|     NonBonded Calc       3.65   49.97
+|     Exclude Masked       0.05    0.73
+|     Other                0.09    1.25
+|     ---------------------------------
+|     Total                3.79   51.95
+
+|  PME Reciprocal Force CPU Time, Average for All Tasks:
+|
+|     Routine              Sec        %
+|     ---------------------------------
+|     1D bspline           0.05    0.67
+|     Grid Charges         0.07    1.00
+|     Scalar Sum           0.12    1.58
+|     Gradient Sum         0.09    1.18
+|     FFT                  1.25   17.13
+|     ---------------------------------
+|     Total                1.57   21.56
+
+|  PME Load Balancing CPU Time, Average for All Tasks:
+|
+|     Routine                 Sec        %
+|     ------------------------------------
+|     Atom Reassign           0.00    0.00
+|     Image Reassign          0.00    0.02
+|     FFT Reassign            0.00    0.00
+|     ------------------------------------
+|     Total                   0.00    0.02
+
+|  Master Setup CPU time:            0.44 seconds
+|  Master NonSetup CPU time:         7.33 seconds
+|  Master Total CPU time:            7.77 seconds     0.00 hours
+
+|  Master Setup wall time:           1    seconds
+|  Master NonSetup wall time:        8    seconds
+|  Master Total wall time:           9    seconds     0.00 hours
